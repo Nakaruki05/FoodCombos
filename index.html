@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="input">
+        <input id="order" type="text" placeholder="What to order?">
+        <button onclick="display()">Show List</button><br>
+        <p>Foods ,Drinks ,Dessert</p>
+    </div>
+    <br><br><br><br><br>
+    <h2 id="Name"></h2>
+    <h2 id="list"></h2>
+    <h2 id="list1"></h2>
+    <h2 id="list2"></h2>
+    <h2 id="list3"></h2>
+
+    <script>
+        function display(){
+            let Type = document.getElementById("order").value;
+
+            switch(Type){
+                case"Drinks":
+                    document.getElementById("Name").innerText = "Menu For Drinks";
+                    document.getElementById("list").innerText = "Coke - 2$";
+                    document.getElementById("list1").innerText = "Mountain Dew - 2$";
+                    document.getElementById("list2").innerText = "Sprite - 2$";
+                    document.getElementById("list3").innerText = "Sting - 2$";
+                    break;
+
+                case"Foods":
+                    document.getElementById("Name").innerText = "Menu For Foods";
+                    document.getElementById("list").innerText = "Fries - 3$";
+                    document.getElementById("list1").innerText = "Chicken Curry - 5$";
+                    document.getElementById("list2").innerText = "Sushi - 5$";
+                    document.getElementById("list3").innerText = "Ichiraku Ramen - 10$";
+                    break;
+
+                case"Dessert":
+                    document.getElementById("Name").innerText = "Menu For Dessert";
+                    document.getElementById("list").innerText = "Pudding - 10$";
+                    document.getElementById("list1").innerText = "Icew Cream - 3$";
+                    document.getElementById("list2").innerText = "Pancake - 2$";
+                    document.getElementById("list3").innerText = "Strawberry Cake - 7$";
+                    break;
+                
+                default:
+                    alert("Invalid Cathegory")
+            }
+        }
+    </script>
+</body>
+</html>

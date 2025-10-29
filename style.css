@@ -1,0 +1,23 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    text-align: center;
+    background-color: palevioletred;
+}
+
+.input{
+    padding: 10px;
+}
+
+.input p{
+    margin-right: 100px;
+    color: rgb(82, 83, 84);
+}
+
+input, button{
+    padding: 5px;
+
+}
